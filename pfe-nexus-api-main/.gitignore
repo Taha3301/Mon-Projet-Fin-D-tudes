@@ -1,0 +1,85 @@
+# ===============================
+# ✅ ASP.NET Core + Rider + VS Code GitIgnore
+# ===============================
+
+# === Invoices ===
+# Keep folder, ignore files
+wwwroot/invoices/*
+!wwwroot/invoices/.gitkeep
+
+# === Build results ===
+bin/
+obj/
+
+# Sometimes bin/obj still get pushed because of case sensitivity or force-pushes
+# To hard-reset them, run this once: git rm -r --cached bin obj
+
+# === Logs ===
+[Ll]og/
+[Ll]ogs/
+*.log
+
+# === User-specific files ===
+*.user
+*.userosscache
+*.suo
+*.userprefs
+*.rsuser
+
+# === Visual Studio ===
+.vs/
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+
+# === JetBrains Rider ===
+.idea/
+*.sln.iml
+
+# === .NET Core ===
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# === ASP.NET Scaffolding ===
+ScaffoldingReadMe.txt
+
+# === NuGet Packages ===
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# === Local Development Configs ===
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# === Temporary/System files ===
+*.swp
+*~ 
+*.*~ 
+.DS_Store
+Thumbs.db
+
+# === SQLite (if used locally)
+*.sqlite
+*.sqlite3
+
+# === Test Results
+TestResults/
+*.trx
+
+# === Environment Files
+.env
+.env.*
+
+# === Optional: Node/npm if mixed with frontend
+node_modules/
+dist/
+
+# === Ignore migrations if auto-generated (optional)
+# **Uncomment if needed**
+#Migrations/
+
